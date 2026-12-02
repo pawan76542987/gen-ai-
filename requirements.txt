@@ -1,0 +1,4 @@
+pypdf
+pytesseract
+pillow
+pyobjc-framework-Vision; sys_platform == "darwin"
